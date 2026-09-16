@@ -480,30 +480,40 @@ h2 .highlight-1 {
   }
 
   /* ヘッダー */
-  .header .container {
-    padding: 15px;
-  }
+  /* ヘッダー */
+.header .container { 
+  padding: 15px 10px;
+}
 
-  .header-logo {
-    font-size: 15px;
-    margin-right: 15px;
-  }
+.header-logo { 
+  font-size: 15px; 
+  margin-right: 8px;
+}
 
-  .gnav-item:not(:last-child) {
-    margin-right: 10px;
-  }
+.gnav {
+  flex: 1;
+  min-width: 0;
+}
 
-  .gnav-item a {
+.gnav-list {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.gnav-item:not(:last-child) { 
+  margin-right: 3px;
+}
+
+.gnav-item a { 
   font-size: 8px;
 }
 
-.gnav-item:not(:last-child) {
-  margin-right: 4px;
+.gnav-item a:after { 
+  display: none;
 }
 
-  .gnav-item a:after {
-    display: none;
-  }
   .pc-only {
   display: none;
 }
